@@ -6,3 +6,7 @@ __pycache__/
 capstun/Datasets/Capstone_2/
 capstun/Datasets/Capstone_3/
 capstun/autonomous_driving/data/raw/Images
+capstun/autonomous_driving/data/images
+capstun/autonomous_driving/data/images/train
+capstun/autonomous_driving/data/images/val
+capstun/autonomous_driving/data
