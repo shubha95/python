@@ -56,3 +56,6 @@ capstun/autonomous_driving/data/raw/
 # Always keep everything under outputs/ (charts, val_batch*_pred.jpg, train_batch*.jpg, predictions, csv, json)
 capstun/autonomous_driving/outputs/
 capstun/autonomous_driving/outputs/**
+
+# app: temporary uploaded weights
+.uploaded_weights.pt

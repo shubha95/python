@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+primaryColor = "#14B8A6"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#E6EDF7"
+borderColor = "#25324D"
+linkColor = "#5EEAD4"
+baseRadius = "10px"
+buttonRadius = "10px"
+showWidgetBorder = true
+showSidebarBorder = true
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+chartCategoricalColors = ["#14B8A6", "#38BDF8", "#A78BFA", "#F59E0B", "#F472B6", "#34D399", "#F87171"]
+
+[server]
+maxUploadSize = 50

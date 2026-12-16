@@ -1,0 +1,8 @@
+ultralytics>=8.3
+streamlit>=1.40
+pillow
+pandas
+numpy
+# torch / torchvision are installed with ultralytics (CPU build is fine).
+# For an NVIDIA GPU, install the CUDA build first, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
