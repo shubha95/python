@@ -10,3 +10,49 @@ capstun/autonomous_driving/data/images
 capstun/autonomous_driving/data/images/train
 capstun/autonomous_driving/data/images/val
 capstun/autonomous_driving/data
+Advanced_Generative_Ai/
+# Python / Jupyter
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vector DBs / caches
+chroma_db/
+.pytest_cache/
+.ruff_cache/
+
+# Autonomous driving capstone: pretrained weights, training checkpoints, runs
+capstun/autonomous_driving/notebooks/*.pt
+capstun/autonomous_driving/models/*/weights/last.pt
+capstun/autonomous_driving/models/*/weights/epoch*.pt
+capstun/autonomous_driving/runs/
+runs/
+*.cache
+
+# Autonomous driving: files not needed after training (keep best.pt, results.csv/png, curves, final model)
+capstun/autonomous_driving/models/*/weights/epoch*.pt
+capstun/autonomous_driving/models/*/weights/last.pt
+capstun/autonomous_driving/models/*/train_batch*.jpg
+capstun/autonomous_driving/models/*/val_batch*.jpg
+capstun/autonomous_driving/models/*/labels*.jpg
+capstun/autonomous_driving/models/tune*/
+capstun/autonomous_driving/models/*smoke*/
+capstun/autonomous_driving/notebooks/*.pt
+capstun/autonomous_driving/data/vehicles/
+capstun/autonomous_driving/data/raw/
+*.pt.tmp
+*.onnx
+*.engine
+*.torchscript
+*.log
+
+# Always keep everything under outputs/ (charts, val_batch*_pred.jpg, train_batch*.jpg, predictions, csv, json)
+capstun/autonomous_driving/outputs/
+capstun/autonomous_driving/outputs/**
